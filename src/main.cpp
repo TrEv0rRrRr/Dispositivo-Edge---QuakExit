@@ -10,14 +10,14 @@
 #include <math.h>
 
 // ---------- Pines ----------
-static constexpr int PIN_RELAY = 16;   // relé de la chapa electromagnética
-static constexpr int PIN_LIGHTS = 17;  // luces de emergencia
+static constexpr int PIN_RELAY = 26;   // relé de la chapa electromagnética
 static constexpr int PIN_SDA = 21;     // I2C: datos (MPU6050)
 static constexpr int PIN_SCL = 22;     // I2C: reloj (MPU6050)
-static constexpr int PIN_GREEN = 25;   // LED verde: normal
-static constexpr int PIN_YELLOW = 26;  // LED amarillo: precaución
-static constexpr int PIN_RED = 27;     // LED rojo: emergencia
-static constexpr int PIN_BUZZER = 14;  // buzzer activo
+static constexpr int PIN_RED = 4;      // LED rojo: emergencia
+static constexpr int PIN_YELLOW = 17;  // LED amarillo: precaución
+static constexpr int PIN_GREEN = 18;   // LED verde: normal
+static constexpr int PIN_LIGHTS = 3;   // luces de emergencia (LED blanco)
+static constexpr int PIN_BUZZER = 23;  // buzzer activo
 static constexpr int PIN_BUTTON = 32;  // INPUT_PULLUP, botón a GND
 static constexpr int PIN_BATTERY = 34; // ADC, divisor 100k/100k
 static constexpr int PIN_MAINS = 35;   // ADC, divisor desde el adaptador de 5V
